@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Halo Lids – Sicher trinken. Besser feiern.</title>
+<meta name="description" content="Leuchtende, wiederverwendbare Silikon-Deckel gegen Drink-Spiking. In Sekunden aufgesetzt – barfreundlich, hygienisch und stylisch wie ein Halo.">
+<link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop stop-color='%23FFD84D'/><stop offset='1' stop-color='%236C5CE7'/></linearGradient></defs><rect width='64' height='64' rx='14' fill='url(%23g)' opacity='.15'/><ellipse cx='32' cy='20' rx='18' ry='6' stroke='url(%23g)' stroke-width='3' fill='none'/></svg>">
+<style>
+:root{
+  --ink:#101425;--muted:#5C6275;--line:rgba(16,20,37,.08);
+  --accent:#6C5CE7;--accent2:#2D9CDB;--accent3:#FFD84D;
+  --bg:#F7F8FC;--card:#FFFFFF;
+}
+*{box-sizing:border-box} html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none} img{max-width:100%;display:block}
+.container{max-width:1160px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(255,255,255,.7);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800}
+.btn{display:inline-flex;gap:10px;align-items:center;padding:12px 16px;border-radius:14px;border:1px solid var(--line);background:linear-gradient(90deg,var(--accent3),var(--accent),var(--accent2));color:white;font-weight:700;cursor:pointer}
+.btn.secondary{background:transparent;color:var(--ink)}
+.pill{display:inline-block;padding:6px 10px;border:1px solid var(--line);border-radius:999px;font-size:12px;color:var(--muted)}
+.hero{position:relative;overflow:hidden}
+.hero-bg{height:56vw;max-height:540px;background:
+  radial-gradient(60% 60% at 50% 30%, rgba(255,216,77,.45), transparent 60%),
+  radial-gradient(60% 60% at 70% 60%, rgba(108,92,231,.35), transparent 60%),
+  radial-gradient(60% 60% at 30% 70%, rgba(45,156,219,.30), transparent 60%);}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,255,255,.65),rgba(255,255,255,.15),rgba(255,255,255,.75))}
+.hero-content{position:relative;margin-top:-220px;padding-bottom:20px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h1{font-size:clamp(36px,6vw,60px);line-height:1.05;margin:8px 0 12px;letter-spacing:-.02em}
+h2{font-size:clamp(24px,4vw,36px);margin:0 0 10px}
+.lead{font-size:clamp(16px,3vw,20px);color:var(--muted);max-width:820px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:22px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:center}
+.stat b{font-size:20px}
+@media (max-width:860px){.stats{grid-template-columns:1fr}}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.col-7{grid-column:span 7}.col-5{grid-column:span 5}.col-6{grid-column:span 6}.col-12{grid-column:span 12}
+@media (max-width:960px){.col-7,.col-5,.col-6{grid-column:span 12}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 10px 30px rgba(16,20,37,.04)}
+.list{display:grid;gap:10px;margin-top:10px}.list li{list-style:none;display:flex;gap:10px;align-items:flex-start}
+.tag{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:4px 8px}
+.pricing{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media (max-width:1000px){.pricing{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.pricing{grid-template-columns:1fr}}
+.price .title{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.price .amount{font-size:24px;font-weight:800;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.badge{background:linear-gradient(90deg,var(--accent3),var(--accent));padding:3px 8px;border-radius:999px;font-size:12px;color:#000}
+footer{padding:28px 0 56px;color:var(--muted)}
+.fixed-wa{position:fixed;right:16px;bottom:16px;z-index:50}
+.lang{display:flex;gap:8px}
+.lang button{border:1px solid var(--line);background:white;border-radius:10px;padding:6px 10px;cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <svg width="140" height="36" viewBox="0 0 240 64" xmlns="http://www.w3.org/2000/svg" aria-label="Halo Lids">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFD84D"/><stop offset="50%" stop-color="#6C5CE7"/><stop offset="100%" stop-color="#2D9CDB"/></linearGradient></defs>
+        <ellipse cx="40" cy="18" rx="28" ry="8" stroke="url(#g)" stroke-width="4" fill="none"/>
+        <text x="78" y="28" font-family="Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial" font-weight="800" font-size="18" fill="#101425">Halo Lids</text>
+      </svg>
+    </div>
+    <nav class="links" aria-label="Hauptnavigation">
+      <a href="#produkt" class="i18n" data-de="Produkt" data-en="Product" data-fr="Produit">Produkt</a>
+      <a href="#shop" class="i18n" data-de="Preise" data-en="Pricing" data-fr="Tarifs">Preise</a>
+      <a href="#faq">FAQ</a>
+      <a href="#kontakt" class="btn i18n" data-de="Kontakt" data-en="Contact" data-fr="Contact">Kontakt</a>
+    </nav>
+    <div class="lang">
+      <button onclick="setLang('de')">DE</button>
+      <button onclick="setLang('en')">EN</button>
+      <button onclick="setLang('fr')">FR</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="pill i18n" data-de="Sicher trinken · Besser feiern" data-en="Drink safer · Party better" data-fr="Boire plus sûr · Faire la fête mieux">Sicher trinken · Besser feiern</span>
+      <h1 class="i18n" data-de="Leuchtende Schutzdeckel für Bars, Clubs & dich" data-en="Glowing protection lids for bars, clubs & you" data-fr="Couvercles lumineux pour bars, clubs & toi">Leuchtende Schutzdeckel für Bars, Clubs & dich</h1>
+      <p class="lead i18n" data-de="Wiederverwendbare Silikon-Deckel gegen Drink-Spiking. In Sekunden aufgesetzt – hygienisch, barfreundlich und stylisch wie ein Halo." data-en="Reusable silicone lids against drink-spiking. On in seconds – hygienic, bar-friendly and styled like a halo." data-fr="Couvercles en silicone réutilisables contre le spike. En place en quelques secondes – hygiénique, pratique et style halo.">Wiederverwendbare Silikon-Deckel gegen Drink-Spiking. In Sekunden aufgesetzt – hygienisch, barfreundlich und stylisch wie ein Halo.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:10px">
+        <a href="#shop" class="btn i18n" data-de="Jetzt bestellen" data-en="Shop now" data-fr="Commander">Jetzt bestellen</a>
+        <a href="#produkt" class="btn secondary i18n" data-de="So funktioniert’s" data-en="How it works" data-fr="Comment ça marche">So funktioniert’s</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>2</b><div class="i18n" data-de="Sekunden pro Drink" data-en="Seconds per drink" data-fr="Secondes par boisson">Sekunden pro Drink</div></div>
+        <div class="stat"><b>3</b><div class="i18n" data-de="Größen" data-en="Sizes" data-fr="Tailles">Größen</div></div>
+        <div class="stat"><b>Halo</b><div class="i18n" data-de="Glow-Effekt" data-en="Glow effect" data-fr="Effet lumineux">Glow-Effekt</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="produkt">
+    <div class="container grid">
+      <div class="col-7 card">
+        <h2 class="i18n" data-de="So funktioniert’s" data-en="How it works" data-fr="Comment ça marche">So funktioniert’s</h2>
+        <ul class="list">
+          <li>✅ <div><b class="i18n" data-de="Aufsetzen" data-en="Slip on" data-fr="Pose">Aufsetzen</b><br><span class="muted i18n" data-de="Über den Becherrand spannen. Strohhalm durch die Öffnung – fertig." data-en="Stretch over the rim. Straw through the opening – done." data-fr="Étirez sur le bord. Paille à travers l’ouverture – c’est prêt.">Über den Becherrand spannen. Strohhalm durch die Öffnung – fertig.</span></div></li>
+          <li>🧼 <div><b class="i18n" data-de="Hygiene" data-en="Hygiene" data-fr="Hygiène">Hygiene</b><br><span class="muted i18n" data-de="Lebensmittelechtes Silikon. Leicht zu reinigen. Einweg/Mehrweg möglich." data-en="Food-grade silicone. Easy to clean. Disposable/reusable options." data-fr="Silicone contact alimentaire. Facile à nettoyer. Jetable/réutilisable.">Lebensmittelechtes Silikon. Leicht zu reinigen. Einweg/Mehrweg möglich.</span></div></li>
+          <li>✨ <div><b class="i18n" data-de="Halo-Glow" data-en="Halo glow" data-fr="Halo glow">Halo-Glow</b><br><span class="muted i18n" data-de="Leuchtet im Dunkeln (lichtaktiviert) – sichtbar wie ein Halo. Sieht gut aus, signalisiert Schutz." data-en="Glow-in-the-dark (light-charged) – visible like a halo. Looks great, signals protection." data-fr="Brille dans le noir (chargé par la lumière) – visible comme un halo. Beau et signale la protection.">Leuchtet im Dunkeln (lichtaktiviert) – sichtbar wie ein Halo. Sieht gut aus, signalisiert Schutz.</span></div></li>
+        </ul>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
+          <span class="tag i18n" data-de="Schnell & simpel" data-en="Quick & simple" data-fr="Rapide & simple">Schnell & simpel</span>
+          <span class="tag i18n" data-de="Wiederverwendbar" data-en="Reusable" data-fr="Réutilisable">Wiederverwendbar</span>
+          <span class="tag i18n" data-de="Branding optional" data-en="Branding optional" data-fr="Branding optionnel">Branding optional</span>
+        </div>
+        <p style="margin-top:8px;font-size:12px;color:#5C6275" class="i18n" data-de="Hinweis: Halo Lids ist eine präventive Maßnahme und keine Garantie. Bitte bleibt aufmerksam & achtet aufeinander." data-en="Note: Halo Lids improves safety but is not a guarantee. Please stay alert & look out for each other." data-fr="Note : Halo Lids améliore la sécurité mais n’est pas une garantie. Restez vigilants.">Hinweis: Halo Lids ist eine präventive Maßnahme und keine Garantie. Bitte bleibt aufmerksam & achtet aufeinander.</p>
+      </div>
+      <div class="col-5 card">
+        <h3 class="i18n" data-de="Für wen?" data-en="For whom?" data-fr="Pour qui ?">Für wen?</h3>
+        <p class="i18n" data-de="Clubs, Bars, Festivals, Studentenfeste. Ideal, wenn ihr ein sichtbares Zeichen für Sicherheit setzen wollt." data-en="Clubs, bars, festivals, student parties. Ideal if you want a visible sign of safety." data-fr="Clubs, bars, festivals, soirées étudiantes. Idéal pour un signe visible de sécurité.">Clubs, Bars, Festivals, Studentenfeste. Ideal, wenn ihr ein sichtbares Zeichen für Sicherheit setzen wollt.</p>
+        <h3>Pilot-Kit</h3>
+        <ul class="list">
+          <li>• 100 Halo Lids (gemischt)</li>
+          <li>• Awareness-Sticker + Mini-Poster</li>
+          <li>• QR-Meldeformular (Template)</li>
+          <li>• 1-Seiten-Schulung fürs Team</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="shop">
+    <div class="container">
+      <h2 class="i18n" data-de="Preise & Pakete" data-en="Pricing" data-fr="Tarifs">Preise & Pakete</h2>
+      <p class="lead i18n" data-de="Bezahlbar für dich – mit fairer Marge für Wachstum." data-en="Affordable for you – with a fair margin for growth." data-fr="Abordable pour toi – avec une marge juste pour grandir.">Bezahlbar für dich – mit fairer Marge für Wachstum.</p>
+      <div class="pricing" id="pricing"></div>
+      <script>
+        const items = [
+          {id:'single', name:'Halo Lid (1×)', price:9.9, desc:'Ein Stück, ideal zum Mitnehmen.', badge:'Beliebt'},
+          {id:'duo', name:'Halo Lid Duo (2×)', price:16.9, desc:'Für dich & deine Begleitung.', badge:'Deal'},
+          {id:'five', name:'Halo Lid Pack (5×)', price:29.9, desc:'Gruppen-Pack für die Crew.', badge:'Spart'},
+          {id:'ten', name:'Halo Lid Family (10×)', price:49.9, desc:'Für Freundeskreis & Weekender.', badge:'Best Value'}
+        ];
+        function fmtCHF(n){return new Intl.NumberFormat('de-CH',{style:'currency',currency:'CHF'}).format(n)}
+        const wrap = document.getElementById('pricing');
+        items.forEach(p=>{
+          const card = document.createElement('div');
+          card.className='price card';
+          card.innerHTML=`
+            <div class="title"><span>${p.name}</span><span class="badge">${p.badge}</span></div>
+            <div class="amount">${fmtCHF(p.price)}</div>
+            <p style="color:#5C6275">${p.desc}</p>
+            <p style="margin-top:10px"><a class="btn" href="https://wa.me/41766048763" target="_blank">WhatsApp · Bestellen</a></p>`;
+          wrap.appendChild(card);
+        });
+      </script>
+      <div class="card" style="margin-top:14px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+        <div>
+          <div class="i18n" data-de="Für Bars & Events" data-en="For bars & events" data-fr="Pour bars & événements"><b>Für Bars & Events</b></div>
+          <p class="i18n" data-de="100+ Stück, Branding oder Sponsoring? Fragt unser Club/Event-Kit an – wir melden uns schnell." data-en="100+ units, branding or sponsorship? Ask for our club/event kit – quick reply." data-fr="100+ pièces, branding ou sponsoring ? Demandez notre kit Club/Événement – réponse rapide.">100+ Stück, Branding oder Sponsoring? Fragt unser Club/Event-Kit an – wir melden uns schnell.</p>
+        </div>
+        <a class="btn" target="_blank" href="https://wa.me/41766048763?text=B2B%20Anfrage%3A%20Club%2FEvent%20Kit%20(Halo%20Lids)">WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <h2>FAQ</
